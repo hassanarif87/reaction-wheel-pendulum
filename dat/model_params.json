@@ -1,0 +1,9 @@
+{
+    "j_pend": 1.0,
+    "m_pend": 1.0,
+    "j_flywheel": 1.0,
+    "l_com": 1.0,
+    "g": 9.81,
+    "b_alpha": 0.1,
+    "b_theta": 0.1
+}

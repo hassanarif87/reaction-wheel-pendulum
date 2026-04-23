@@ -1,0 +1,18 @@
+[project]
+name = "reaction-wheel-pendulum"
+version = "0.1.0"
+description = "Modeling and control of an inverted pendulum with a reaction wheel"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "control>=0.10.2",
+    "dataclasses-json>=0.6.7",
+    "numpy>=2.2.6",
+    "scipy>=1.15.3",
+    "sympy>=1.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
