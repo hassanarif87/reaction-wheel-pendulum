@@ -1,9 +1,11 @@
 {
-    "j_pend": 1.0,
-    "m_pend": 1.0,
-    "j_flywheel": 1.0,
-    "l_com": 1.0,
+    "j_pend": 0.0103,
+    "m_pend": 0.4753,
+    "j_flywheel": 0.0013,
+    "l_com": 0.131,
     "g": 9.81,
-    "b_alpha": 0.1,
-    "b_theta": 0.1
+    "b_alpha": 0,
+    "b_theta": 5.6799e-6,
+    "m_gain": 0.0447,
+    "m_damping": 0.0131
 }

@@ -648,6 +648,7 @@ dependencies = [
     { name = "dataclasses-json" },
     { name = "numpy" },
     { name = "scipy" },
+    { name = "slycot" },
     { name = "sympy" },
 ]
 
@@ -662,6 +663,7 @@ requires-dist = [
     { name = "dataclasses-json", specifier = ">=0.6.7" },
     { name = "numpy", specifier = ">=2.2.6" },
     { name = "scipy", specifier = ">=1.15.3" },
+    { name = "slycot", specifier = ">=0.6.1" },
     { name = "sympy", specifier = ">=1.14.0" },
 ]
 
@@ -707,6 +709,15 @@ sdist = { url = "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl", hash = "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274", size = 11050, upload-time = "2024-12-04T17:35:26.475Z" },
 ]
+
+[[package]]
+name = "slycot"
+version = "0.6.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/6e/2e/adcd8af942ff732ebd7b8f247d9a2623cbefe3c232f6db93e7ee1bab16b3/slycot-0.6.1.tar.gz", hash = "sha256:0ef1c71a16d4703797fd3955b6908c7df0c0079a06940ade96ede28c7b5520b0", size = 3081433, upload-time = "2025-11-16T11:07:43.643Z" }
 
 [[package]]
 name = "stack-data"

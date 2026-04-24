@@ -9,6 +9,7 @@ dependencies = [
     "dataclasses-json>=0.6.7",
     "numpy>=2.2.6",
     "scipy>=1.15.3",
+    "slycot>=0.6.1",
     "sympy>=1.14.0",
 ]
 
